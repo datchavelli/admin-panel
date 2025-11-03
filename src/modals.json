@@ -1,0 +1,29 @@
+[
+    {
+        "modal_id": "1",
+        "title": "Izmeni Stavku",
+        "body": "",
+        "footer": "<button type=\"button\" data-bs-dismiss=\"modal\" class=\"btn btn-outline btn-primary close\" data-dismiss=\"modal\"><i class=\"ri-close-fill\"></i> Zatvori prozor</button><button type=\"button\" class=\"btn btn-secondary\" name='btnUpdate' id='azuriraj'><i class=\"ri-save-line\"></i> Sačuvaj izmene</button>",
+        "roles": [1, 1337, 16],
+        "is_active": true,
+        "is_ajax": true
+    },
+    {
+        "modal_id": "2",
+        "title": "Dodaj Stavku",
+        "body": "",
+        "footer": "<button type=\"button\" data-bs-dismiss=\"modal\" class=\"btn btn-outline btn-primary close\" data-dismiss=\"modal\"><i class=\"ri-close-fill\"></i> Zatvori prozor</button><button type=\"button\" class=\"btn btn-secondary\" name='btnAdd' id='dodajElement'><i class=\"ri-add-line\"></i> Dodaj </button>",
+        "roles": [2,16,1337],
+        "is_active": true,
+        "is_ajax": false
+    },
+    {
+        "modal_id": "3",
+        "title": "Bulk Insert Stavki",
+        "body": "<input type='hidden' id='bulkGuid' name='guid' value=''><form id='submitExcelForm' action='/manage/bulk-insert-data' enctype=\"multipart/form-data\" method=\"post\"><div class=\"edit-row row-textfield komentar\"><label for='komentar_bulk' class=\"edit-label\">Komentar</label><input type='text' maxlength=\"255\" class='form-control' id='komentar_bulk' name='komentar_bulk'></div><div class=\"edit-row row-textarea komentar\"><label for='excelData'>Nove Stavke</label><textarea rows='5' class='form-control' id='excelData' name='excelData' ></textarea></div></form>",
+        "footer": "<button type=\"submit\" class=\"btn btn-secondary\" name='btnAdd' id='dodajElementBulk'><i class=\"ri-add-line\"></i> Dodaj </button><button type=\"submit\" class=\"btn btn-secondary\" name='btnDownload' id='primerExcela'><i class=\"ri-download-line\"></i> Preuzmi Primer Import-a </button>",
+        "roles": [2,16,1337],
+        "is_active": true,
+        "is_ajax": false
+    }
+]

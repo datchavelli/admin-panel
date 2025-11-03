@@ -1,0 +1,13 @@
+* {
+  --primary-color-hs: 206deg 100%;
+  --primary-color-l: 47%;
+	--secondary-color-hs: 200deg 100%;
+	--secondary-color-l: 63%;
+}
+
+.myp-head .logo {
+  margin-right: auto;
+}
+.myp-head h1 {
+  display: none;
+}

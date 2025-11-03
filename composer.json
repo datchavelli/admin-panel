@@ -1,0 +1,19 @@
+{
+    "name": "my-office/admin-panel",
+    "description": "Dynamic Admin Panel for b2c and b2b projects",
+    "autoload": {
+        "psr-4": {
+            "AdminPanel\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Danilo Zdravkovic",
+            "email": "danilo@myoffice.rs"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "symfony/http-foundation": "5.4.48"
+    }
+}
